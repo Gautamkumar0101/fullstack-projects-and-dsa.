@@ -1,0 +1,13 @@
+{
+  "name": "polling-app",
+  "version": "1.0.0",
+  "description": "Create polls and vote on them.",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

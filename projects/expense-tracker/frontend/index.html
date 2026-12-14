@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Expense Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Expense Tracker</h1>
+  <form id="form"><input name="label" placeholder="Spent on" aria-label="Spent on" required><input name="amount" type="number" step="0.01" min="0.01" placeholder="Amount" aria-label="Amount" required><button>Add</button></form>
+  <p id="error" role="alert"></p>
+  <p id="summary"></p>
+  <ul id="list"></ul>
+  <script src="app.js"></script>
+</body>
+</html>
